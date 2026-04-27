@@ -1,0 +1,18 @@
+# Datasets and model weights — too large for git
+data/
+work_dirs/
+results/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Editors
+.DS_Store
+*.swp
+
+# SLURM logs
+*.out
+*.err
